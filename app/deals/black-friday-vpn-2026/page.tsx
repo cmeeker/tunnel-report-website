@@ -79,8 +79,7 @@ export default function BlackFridayVpnHubPage() {
 
       <section className="prose-dark space-y-4">
         <p>
-          Surfshark&apos;s pricing page labels Surfshark One (24 months + 3 extra months) a
-          &quot;Black Friday deal.&quot; Check Surfshark&apos;s page for current pricing. Renewal:
+          Surfshark&apos;s pricing page now labels this offer a Winter deal, valid until January 4, 2027 (checked December 7, 2026). Check Surfshark&apos;s page for current pricing. Renewal:
           check at checkout. Check each provider&apos;s page for current pricing.
         </p>
         <p>{PRICE_CHANGE_LINE}</p>
@@ -98,7 +97,7 @@ export default function BlackFridayVpnHubPage() {
           rows={[
             [
               "Surfshark",
-              "Black Friday deal (per Surfshark)",
+              "Winter deal (per Surfshark, valid until January 4, 2027; checked December 7, 2026)",
               "Surfshark One, 24 mo + 3 mo",
               "See current pricing",
               "Check at checkout",
@@ -109,7 +108,7 @@ export default function BlackFridayVpnHubPage() {
             ],
             [
               "NordVPN",
-              "Black Friday deal (per NordVPN)",
+              "Deal ends December 9, 2026 (per NordVPN)",
               "Basic, 2-year + 3 mo",
               "See current pricing",
               "See current pricing",
@@ -168,13 +167,12 @@ export default function BlackFridayVpnHubPage() {
       <section className="prose-dark space-y-4">
         <h2 className="text-2xl font-bold text-white">Where to check each provider&apos;s Black Friday offer</h2>
         <p>
-          Surfshark&apos;s pricing page labels Surfshark One (24 months + 3 extra months) a
-          &quot;Black Friday deal.&quot; Check each provider&apos;s page for current pricing.
-          Black Friday 2026 is Friday, November 27, 2026, the date given on{" "}
+          Surfshark&apos;s pricing page now labels this offer a Winter deal, valid until January 4, 2027 (checked December 7, 2026). Check each provider&apos;s page for current pricing.
+          December 9, 2026, the end date given on{" "}
           <PlainOutboundLink href={vendorSources.nordBlackFriday}>
-            NordVPN&apos;s Black Friday page
+            NordVPN&apos;s Cyber Monday page
           </PlainOutboundLink>
-          .
+          {" (checked December 7, 2026)"}
         </p>
       </section>
 
@@ -221,10 +219,9 @@ export default function BlackFridayVpnHubPage() {
       </section>
 
       <section className="prose-dark space-y-4">
-        <h2 className="text-2xl font-bold text-white">Surfshark: Black Friday deal (per Surfshark)</h2>
+        <h2 className="text-2xl font-bold text-white">Surfshark: Winter deal (per Surfshark, valid until January 4, 2027; checked December 7, 2026)</h2>
         <p>
-          Surfshark&apos;s pricing page labels Surfshark One (24 months + 3 extra months) a
-          &quot;Black Friday deal.&quot; Check Surfshark&apos;s page for current pricing.
+          Surfshark&apos;s pricing page now labels this offer a Winter deal, valid until January 4, 2027 (checked December 7, 2026). Check Surfshark&apos;s page for current pricing.
           Renewal: check at checkout.
         </p>
         <p>

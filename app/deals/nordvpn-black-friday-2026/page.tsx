@@ -158,7 +158,9 @@ export default function NordvpnBlackFridayPage() {
 
       <section className="prose-dark space-y-4">
         <h2 className="text-2xl font-bold text-white">When does the NordVPN deal end?</h2>
-        <p>{nordDealFaqs[5].answer}</p>
+        <p>
+          NordVPN&apos;s Cyber Monday page says the deal runs until December 9, 2026. Offers change, so check NordVPN&apos;s page before you buy.
+        </p>
       </section>
 
       <FaqSection faqs={nordDealFaqs} renderAnswer={renderNordDealAnswer} />
