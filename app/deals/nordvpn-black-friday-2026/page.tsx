@@ -102,7 +102,7 @@ export default function NordvpnBlackFridayPage() {
         <PriceTable
           headers={["Status", "Plan", "Price", "Renewal"]}
           rows={plans.map((plan) => [
-            "Black Friday deal (per NordVPN)",
+            "Deal ends December 9, 2026 (per NordVPN)",
             plan,
             "See current pricing",
             "See current pricing",
