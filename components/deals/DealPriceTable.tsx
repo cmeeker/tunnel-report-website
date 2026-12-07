@@ -35,10 +35,10 @@ export function PriceTable({
   rows: ReactNode[][];
 }) {
   return (
-    <div className="glass-card overflow-x-auto p-2">
+    <div className={`glass-card overflow-x-auto p-2${caption ? " @container" : ""}`}>
       <table className="table-dark">
         {caption ? (
-          <caption className="caption-top px-5 pb-2 pt-4 text-left text-sm italic text-[#94a3b8]">
+          <caption className="caption-top box-border min-w-0 w-[100cqi] max-w-[100cqi] whitespace-normal px-5 pb-2 pt-4 text-left text-sm italic text-[#94a3b8]">
             {caption}
           </caption>
         ) : null}
