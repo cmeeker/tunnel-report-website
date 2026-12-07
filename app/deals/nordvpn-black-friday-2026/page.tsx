@@ -102,7 +102,7 @@ export default function NordvpnBlackFridayPage() {
         <PriceTable
           headers={["Status", "Plan", "Price", "Renewal"]}
           rows={plans.map((plan) => [
-            "Black Friday deal (per NordVPN)",
+            "Deal ends December 9, 2026 (per NordVPN)",
             plan,
             "See current pricing",
             "See current pricing",
@@ -119,8 +119,8 @@ export default function NordvpnBlackFridayPage() {
       <section className="prose-dark space-y-4">
         <h2 className="text-2xl font-bold text-white">NordVPN&apos;s Black Friday 2026 deal at a glance</h2>
         <p>
-          Plans covered: Basic, Complete, and Prime. NordVPN publishes Black Friday information on{" "}
-          <PlainOutboundLink href={vendorSources.nordBlackFriday}>nordvpn.com/black-friday/</PlainOutboundLink>
+          Plans covered: Basic, Complete, and Prime. NordVPN publishes its current deal end date on{" "}
+          <PlainOutboundLink href="https://nordvpn.com/cyber-monday/">nordvpn.com/cyber-monday/</PlainOutboundLink>
           . Check NordVPN&apos;s page for current pricing.
         </p>
       </section>
@@ -158,7 +158,9 @@ export default function NordvpnBlackFridayPage() {
 
       <section className="prose-dark space-y-4">
         <h2 className="text-2xl font-bold text-white">When does the NordVPN deal end?</h2>
-        <p>{nordDealFaqs[5].answer}</p>
+        <p>
+          NordVPN&apos;s Cyber Monday page says the deal runs until December 9, 2026. Offers change, so check NordVPN&apos;s page before you buy.
+        </p>
       </section>
 
       <FaqSection faqs={nordDealFaqs} renderAnswer={renderNordDealAnswer} />

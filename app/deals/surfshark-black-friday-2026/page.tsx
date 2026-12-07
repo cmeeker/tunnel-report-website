@@ -69,8 +69,7 @@ export default function SurfsharkBlackFridayPage() {
 
       <section className="prose-dark space-y-4">
         <p>
-          Surfshark&apos;s pricing page labels Surfshark One (24 months + 3 extra months) a
-          &quot;Black Friday deal.&quot; Check Surfshark&apos;s page for current pricing.
+          Surfshark&apos;s pricing page now labels this offer a Winter deal, valid until January 4, 2027 (checked December 7, 2026). Check Surfshark&apos;s page for current pricing.
           Surfshark does not list the renewal amount on that page, so check the renewal price at
           checkout. {PRICE_CHANGE_LINE}
         </p>
@@ -83,7 +82,7 @@ export default function SurfsharkBlackFridayPage() {
           headers={["Status", "Plan", "Price", "Renewal"]}
           rows={[
             [
-              "Black Friday deal (per Surfshark)",
+              "Winter deal (per Surfshark, valid until January 4, 2027; checked December 7, 2026)",
               "Surfshark One, 24 months + 3 extra months",
               "See current pricing",
               "Check at checkout",
@@ -104,7 +103,7 @@ export default function SurfsharkBlackFridayPage() {
         <h2 className="text-2xl font-bold text-white">Surfshark&apos;s Black Friday 2026 deal at a glance</h2>
         <p>
           The labeled offer is Surfshark One for 24 months + 3 extra months. Check Surfshark&apos;s
-          page for current pricing. The status label is &quot;Black Friday deal (per Surfshark).&quot;
+          page for current pricing. The status label is &quot;Winter deal (per Surfshark, valid until January 4, 2027; checked December 7, 2026).&quot;
           Renewal: check at checkout.
         </p>
       </section>
