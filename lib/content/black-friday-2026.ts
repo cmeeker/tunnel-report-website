@@ -93,7 +93,7 @@ export const hubFaqs: DealFaq[] = [
   {
     question: "Where can I check each VPN's Black Friday 2026 offer?",
     answer:
-      "Surfshark's pricing page labels Surfshark One (24 months + 3 extra months) a Black Friday deal. Check Surfshark's page for current pricing. Renewal is shown at checkout. Prices change often, so check the provider's site before you buy.",
+      "Surfshark's pricing page now labels this offer a Winter deal, valid until January 4, 2027 (checked December 7, 2026). Check Surfshark's page for current pricing. Renewal is shown at checkout. Prices change often, so check the provider's site before you buy.",
   },
   {
     question: "Does the Black Friday price apply when the plan renews?",
@@ -169,7 +169,7 @@ export const surfsharkFaqs: DealFaq[] = [
   {
     question: "What is Surfshark's Black Friday 2026 deal?",
     answer:
-      "Surfshark's pricing page labels Surfshark One (24 months + 3 extra months) a Black Friday deal. Check Surfshark's page for current pricing. Renewal: check at checkout. Prices change often, so check the provider's site before you buy.",
+      "Surfshark's pricing page now labels this offer a Winter deal, valid until January 4, 2027 (checked December 7, 2026). Check Surfshark's page for current pricing. Renewal: check at checkout. Prices change often, so check the provider's site before you buy.",
   },
   {
     question: "How much does Surfshark cost after the first term?",
@@ -213,7 +213,7 @@ export const nordDealFaqs: DealFaq[] = [
   {
     question: "When does the NordVPN deal end?",
     answer:
-      "NordVPN's Black Friday page says the deal runs until December 9, 2026. Offers change, so check NordVPN's page before you buy.",
+      "NordVPN's Cyber Monday page says the deal runs until December 9, 2026. Offers change, so check NordVPN's page before you buy.",
   },
 ];
 

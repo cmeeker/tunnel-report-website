@@ -167,12 +167,12 @@ export default function BlackFridayVpnHubPage() {
       <section className="prose-dark space-y-4">
         <h2 className="text-2xl font-bold text-white">Where to check each provider&apos;s Black Friday offer</h2>
         <p>
-          Surfshark&apos;s pricing page now labels this offer a Winter deal, valid until January 4, 2027 (checked December 7, 2026). Check each provider&apos;s page for current pricing.
-          December 9, 2026, the end date given on{" "}
-          <PlainOutboundLink href={vendorSources.nordBlackFriday}>
+          Surfshark&apos;s pricing page now labels this offer a Winter deal, valid until January 4, 2027 (checked December 7, 2026). Check each provider&apos;s page for current pricing.{" "}
+          NordVPN&apos;s deal ends December 9, 2026, per{" "}
+          <PlainOutboundLink href="https://nordvpn.com/cyber-monday/">
             NordVPN&apos;s Cyber Monday page
           </PlainOutboundLink>
-          {" (checked December 7, 2026)"}
+          {" (checked December 7, 2026)."}
         </p>
       </section>
 
