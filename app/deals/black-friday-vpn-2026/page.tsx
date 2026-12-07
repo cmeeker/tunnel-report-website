@@ -361,8 +361,7 @@ export default function BlackFridayVpnHubPage() {
         <p>
           These rows come from each provider&apos;s own pricing page. Check each
           provider&apos;s page for current pricing for the intro amount and the renewal amount next
-          to the plan length. A row is labeled &quot;Black Friday deal (per [Vendor])&quot; only when
-          that vendor&apos;s page labels the offer a Black Friday deal.
+          to the plan length. Each row shows a vendor&apos;s deal label and end date only as that vendor&apos;s own page states it, with the date it was checked.
         </p>
         <p>
           A deal ends when the vendor page no longer shows it, or when a published end date passes.
