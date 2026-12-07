@@ -120,7 +120,7 @@ export default function NordvpnBlackFridayPage() {
         <h2 className="text-2xl font-bold text-white">NordVPN&apos;s Black Friday 2026 deal at a glance</h2>
         <p>
           Plans covered: Basic, Complete, and Prime. NordVPN publishes its current deal end date on{" "}
-          <PlainOutboundLink href="https://nordvpn.com/cyber-monday/">nordvpn.com/black-friday/</PlainOutboundLink>
+          <PlainOutboundLink href="https://nordvpn.com/cyber-monday/">nordvpn.com/cyber-monday/</PlainOutboundLink>
           . Check NordVPN&apos;s page for current pricing.
         </p>
       </section>
