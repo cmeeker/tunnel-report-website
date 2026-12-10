@@ -28,11 +28,10 @@ function gtagBootstrap(gaId: string) {
       if (!el) return;
       var partner = el.getAttribute("data-partner");
       if (!partner) return;
-      var anchor = el.closest("a");
       gtag("event", "affiliate_click", {
         partner: partner,
-        link_url: anchor && anchor.href ? anchor.href : "",
-        page_path: window.location.pathname
+        page_path: window.location.pathname,
+        link_location: el.getAttribute("data-link-location")
       });
     });
   })();`;
